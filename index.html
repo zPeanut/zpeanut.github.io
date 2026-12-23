@@ -13,6 +13,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
     <script src="https://use.fontawesome.com/releases/v5.0.8/js/all.js"></script>
     <link rel="stylesheet" href="css/style.css">
+    <script defer src='js/email-box.js'></script>
 </head>
 
 <body class="d-flex flex-column min-vh-100">
@@ -56,7 +57,6 @@
                         </article>
 
                     </div>
-
                 </div>
             </div>
         </div>
@@ -71,7 +71,17 @@
                     <div class="footer-icons mb-1">
                         <a href="https://github.com/zpeanut" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                         <a href="https://www.linkedin.com/in/mustafjz" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="mailto:must946@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+
+                        <span style="position: relative; display: inline-block">
+                            <button type="button" aria-label="Email" aria-expanded="false" aria-controls="email-address"
+                                    style="background: none; border: 0; padding: 0; margin: 0 1.5rem; color:#bfbfbf; font-size: 1.5rem">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                            </button>
+                            <span id="email-address" hidden style="position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 1">
+                                <button type="button" class="email-box" style="background: white; cursor: pointer" title="copy email address" aria-live="polite">must946 (at) gmail (dot) com</button>
+                            </span>
+                        </span>
+
                         <a href="https://discord.com/users/mjzpeanut" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
                     </div>
                     <p style="color: #bfbfbf;" class="footer-text mb-0">© 2026 mjzpeanut. All rights reserved.</p>

@@ -96,3 +96,15 @@ html, body {
     color: inherit;
 }
 
+
+.footer-icons .email-box {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0.35rem 0.5rem;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    color: #343434;
+    font-size: 0.95rem;
+    user-select: all;
+}
